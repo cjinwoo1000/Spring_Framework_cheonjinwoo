@@ -4,10 +4,10 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class DiSampleApplication {
+public class SpringMvcViewSampleApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(DiSampleApplication.class, args);
+		SpringApplication.run(SpringMvcViewSampleApplication.class, args);
 	}
 
 }
